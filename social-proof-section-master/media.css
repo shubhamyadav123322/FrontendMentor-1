@@ -1,0 +1,126 @@
+/* MEDIA QUERY MANAGER */
+/* 
+
+0 - 600px;     phone
+600 - 900px;   tablet-portrait
+900 - 1200px;  tablet-landscape
+[1200 - 1800px] is where our normal styles apply
+1800px +;      big-desktop
+*/
+
+/* Breakpoint Arquement choices */
+
+/* 
+
+ORDER: BASE + TYPEORAPHY = GENERAL LAYOUT + GIRD = PAGE LAYOUT + COMPONENTS
+
+*/
+@media (max-width: 75em) {
+  html {
+    font-size: 50%; /* 1rem = 8px= 8/16 = 50% */
+  }
+  
+}
+
+@media (max-width: 56.25em) {
+  html {
+    font-size: 56.25; /* 1rem = 9px= 9/16 = 56.25% */
+  }
+  .row {
+    max-width: 40rem;
+    flex-direction: column;
+  }
+  .proof_heading {
+    font-size: 5rem;
+    text-align: center;
+  }
+
+  .proof_paragraph {
+    font-size: 1.7rem;
+  }
+
+  .proof_summary {
+    font-size: 1.4rem;
+  }
+
+  .social_icon {
+    width: 1.8rem;
+  }
+
+  .proof_one {
+    gap: 0.6rem;
+  }
+
+  .box_paragraph {
+    font-size: 2.5rem;
+  }
+
+  .box_img {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  [class^="col-"] {
+    float: none;
+  }
+  
+  [class^="col-"]:not(:last-child) {
+    margin-bottom: 4rem;
+  }
+  
+  .col-1-of-2 {
+    width: 100%;
+  }
+  
+  .col-1-of-3 {
+    width: 100%;
+  }
+
+  .proof_social:nth-child(1) {
+    margin-left: 0;
+  }
+  
+  .proof_social:nth-child(2) {
+    margin-left: 0;
+  }
+  
+  .proof_social:nth-child(3) {
+    margin-left: 0;
+  }
+
+  .proof_social
+  {
+      display: flex;
+      width: 100%;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 3rem;
+      background-color: hsl(300, 24%, 96%);
+      padding: 1.5rem;
+      border-radius: 8px;
+
+  }
+
+@media (max-width: 37.5em) {
+  html {
+    font-size: 40%;
+  }
+
+  .
+
+  .row{
+    max-width: 40rem;
+  }
+
+  .box_paragraph {
+    font-size: 2.5rem;
+  }
+
+}
+@media (min-width: 112.5em) {
+  html {
+    font-size: 75%; /* 1rem = 12px= 12/16 = 75% */
+  }
+  
+}
